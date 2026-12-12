@@ -1050,3 +1050,27 @@ blockquote {
 .btn-whatsapp:hover { background: #1fb855; }
 .contact-cta-note { font-size: .92rem; }
 .contact-cta-note a { color: var(--color-rust-light); }
+
+/* CUCCIOLATA NON DISPONIBILE */
+.cucciolata-esaurita {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin: var(--space-sm) auto 0;
+    padding: 12px 28px;
+    border: 2px solid var(--color-gold);
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.35);
+}
+.cucciolata-esaurita-titolo {
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+}
+.cucciolata-esaurita-testo {
+    font-size: 0.95rem;
+    color: var(--color-cream);
+}
